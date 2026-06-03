@@ -1,0 +1,55 @@
+{
+  "locales": {
+    "en": {
+      "siteTitle": "Yihan Li",
+      "brand": "Yihan Li",
+      "subtitle": "Robotics & Embodied Intelligence",
+      "description": "Academic portfolio for robotics, embodied intelligence, engineering notes, projects, and CV materials.",
+      "fullName": "Yihan Li",
+      "nativeName": "李溢涵",
+      "footer": "Built with Astro, MDX, Docker, and GitHub Actions.",
+      "heroEyebrow": "Academic website",
+      "heroTitle": "Yihan Li",
+      "heroLede": "I work across robotics, embodied intelligence, software systems, and research tooling.",
+      "heroFocusTitle": "Focus",
+      "heroFocusBody": "Robotics, embodied intelligence, ROS/PX4 systems, simulation, and practical full-stack engineering.",
+      "heroPrimary": "View CV",
+      "heroSecondary": "View projects"
+    },
+    "zh": {
+      "siteTitle": "李溢涵",
+      "brand": "李溢涵",
+      "subtitle": "机器人与具身智能",
+      "description": "李溢涵的个人学术与工程网站，记录机器人、具身智能、项目、笔记与 CV。",
+      "fullName": "李溢涵",
+      "nativeName": "Yihan Li",
+      "footer": "使用 Astro、MDX、Docker 和 GitHub Actions 构建。",
+      "heroEyebrow": "个人学术网站",
+      "heroTitle": "李溢涵",
+      "heroLede": "关注机器人、具身智能、软件系统与研究工具，沉淀项目、文章和简历材料。",
+      "heroFocusTitle": "研究与工程方向",
+      "heroFocusBody": "机器人、具身智能、ROS/PX4、仿真平台，以及面向实际应用的全栈工程。",
+      "heroPrimary": "查看简历",
+      "heroSecondary": "查看项目"
+    }
+  },
+  "images": {
+    "logo": "/assets/images/old-site/logo.gif",
+    "avatar": "/assets/images/old-site/profile.png",
+    "hero": "/assets/images/research-workspace.svg",
+    "heroAlt": "Abstract research workspace with corpus nodes, charts, and interface panels"
+  },
+  "theme": {
+    "variables": {
+      "--bg": "#f8f7f2",
+      "--surface": "#ffffff",
+      "--surface-alt": "#ebe7dc",
+      "--text": "#22211f",
+      "--muted": "#69645c",
+      "--line": "#d8d0c2",
+      "--accent": "#28666e",
+      "--accent-strong": "#183f45",
+      "--highlight": "#b4452d"
+    }
+  }
+}
